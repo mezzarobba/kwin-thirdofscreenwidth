@@ -1,0 +1,20 @@
+{
+  "KPackageStructure": "KWin/Script",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Email": "marc@mezzarobba.net",
+        "Name": "Marc Mezzarobba"
+      }
+    ],
+    "Description": "Resize the active window to a third of the screen's width",
+    "License": "GPL",
+    "Icon": "preferences-system-windows-script-test",
+    "Name": "Resize 1/3",
+    "Id": "thirdofscreenwidth",
+    "Version": 2.0,
+    "EnabledByDefault": true
+  },
+  "X-Plasma-API": "javascript",
+  "X-Plasma-MainScript": "code/main.js"
+}
